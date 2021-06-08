@@ -39,7 +39,8 @@ Composer version 2.1.1 2021-06-04 08:46:46
 
 `$ PATH=$PATH:$HOME/.composer/vendor/bin`
 
-`$ laravelLaravel Installer 4.2.6`
+`$ laravel`
+Laravel Installer 4.2.6
 
 `$ laravel new "Project Name"`
 
