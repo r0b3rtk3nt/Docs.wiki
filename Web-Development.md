@@ -59,4 +59,31 @@ Using version ^3.3 for laravel/ui
 `$ php artisan ui:auth`
 Authentication scaffolding generated successfully.
 
+$ npm install
+
+
+## Compiling Assets (Mix)
+
+`node -v`
+`npm -v`
+
+`$ npm run dev`
+
+> > dev
+> > npm run development
+
+> > development
+> > mix
+
+> sh: mix: command not found
+
+`npm i --save-dev laravel-mix@latest && `
+`npm i --save-dev sass-loader@latest && `
+`npm i --save-dev postcss@latest && `
+`npm i --save-dev webpack@latest`
+
+
+
+
+
 
